@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Hello Doctor",
+  "description": "An application for doctors to record voice prescriptions, transcribe them to text, and print them for patients.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
